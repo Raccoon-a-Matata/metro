@@ -8,7 +8,7 @@ let currentPhoto = 0;
 // LOAD JSON
 // ========================================
 
-fetch("nieuws.json")
+fetch("data/nieuws.json")
 
 
 .then(response => response.json())
@@ -210,7 +210,7 @@ function createEventItem(event) {
                 </small>
 
                 <p class="news-text">
-                    Bekijk <a href="gallerij_pagina.html?event=${encodeURIComponent(event.title)}">hier</a> de foto's van het optreden.
+                    Bekijk <a href="gallerij.html?event=${encodeURIComponent(event.title)}#gallery">hier</a> de foto's van het optreden.
                 </p>
 
             </div>
@@ -277,7 +277,7 @@ latest.innerHTML = newest.map(item => {
 // ========================================
 
 let newsPage = 1;
-let newsPerPage = 8;
+let newsPerPage = 5;
 
 function showAllNews() {
     const container = document.getElementById("all-news");

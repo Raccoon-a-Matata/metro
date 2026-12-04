@@ -208,7 +208,7 @@ nav a:hover::after {
     color: var(--white);
 }
 
-.hero-club{
+.hero-agenda{
      background-image:
         linear-gradient(
             90deg,
@@ -437,16 +437,22 @@ span, p {color: white;}
    EVENTS
 ========================================================= */
 
+
+
+
+
 .agenda-grid {
+    width: 87%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+    margin: 0 auto;
     margin-bottom: 40px;
 }
 
 .event {
     position: relative;
-    padding: 30px;
+    padding: 20px;
     background: var(--white);
     color: var(--text);
     border: 1px solid var(--border);
@@ -534,6 +540,45 @@ a,
     box-shadow: var(--shadow-md);
 }
     */
+
+
+#all-events{
+    width: 87%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+
+
+#all-events .event-item {
+    min-height: 0;
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#all-events .event-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+#all-events .event-item h2 {
+    font-size: 16px;
+    margin: 0;
+}
+
+#all-events .event-item small {
+    font-size: 11px;
+}
+
+#all-events .event-item .news-text {
+    font-size: 12px;
+    margin: 5px 0;
+}
 
 
 
@@ -914,8 +959,10 @@ footer {
     /* Sponsors */
 
     .sponsors {
+        width: 85%;
         grid-template-columns: 1fr 1fr;
         gap: 12px;
+        margin: 0 auto;
     }
 
     .sponsor {

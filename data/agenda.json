@@ -21,7 +21,7 @@
     {
         "date": "13-09-2026",
         "time": "9:00",
-        "title": "Generale Repetitie Prinsjesdag",
+        "title": "Generale Prinsjesdag",
         "location": "Paleis Noordeinde, Den Haag",
         "band": "SDF",
         "description": "Laatste voorbereidingen voor Prinsjesdag."
@@ -78,6 +78,7 @@
         "band": "SDF"
     },
 
+
     {
         "date": "3-07-2027",
         "time": "20:00",
@@ -86,14 +87,31 @@
         "band": "SDF"
     },
 
+    {
+        "date": "21-11-2026",
+        "time": "20:00",
+        "title": "Scheveningen Light Walk",
+        "location": "Scheveningen",
+        "band": "MCB"
+    },
 
     {
-        "date": "3-07-2027",
+        "date": "13-12-2026",
+        "time": "15:30",
+        "title": "Advent- & Kerstzangmiddag",
+        "location": "Scheveningen Dorp",
+        "band": "MCB"
+    },
+
+    {
+        "date": "24-12-2026",
         "time": "20:00",
-        "title": "Taptoe Aalten",
-        "location": "Aalten",
-        "band": "SDF"
+        "title": "Kerstzangavond",
+        "location": "Duindorp",
+        "band": "MCB"
     }
+
+
 
 
 ]

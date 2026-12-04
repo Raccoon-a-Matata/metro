@@ -93,12 +93,19 @@
     ],
 
     "events": [
-  {
-    "title": "Generale Prinsjesdag 2026",
-    "date": "05-12-2027",
-    "location": "Koninklijke Stallen, Den Haag",
-    "folder": "images/events/2026september/belgie/",
-    "numberOfImages": 5
-  }
+    {
+        "title": "Generale Prinsjesdag 2026",
+        "date": "05-12-2027",
+        "location": "Koninklijke Stallen, Den Haag",
+        "folder": "images/events/2026september/belgie/",
+        "numberOfImages": 5
+    },
+    {
+        "title": "Generale Prinsjesdag 2026",
+        "date": "05-12-2027",
+        "location": "Koninklijke Stallen, Den Haag",
+        "folder": "images/events/2026september/belgie/",
+        "numberOfImages": 5
+    }
 ]
 }
