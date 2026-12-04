@@ -1,0 +1,99 @@
+[
+    {
+        "date": "28-8-2026",
+        "time": "11:00",
+        "title": "Streetparade Neuss (D)",
+        "location": "Neuss",
+        "band": "SDF",
+        "description": "Het grootste schietfestival van Duitsland met 7.500 toeschouwers en 45 muziekensembles."
+    },
+
+
+    {
+        "date": "03-09-2026",
+        "time": "19:00",
+        "title": "Repetitie Prinsjesdag",
+        "location": "Paleis Noordeinde, Den Haag",
+        "band": "SDF",
+        "description": "Voorbereidingen voor Prinsjesdag."
+    },
+
+    {
+        "date": "13-09-2026",
+        "time": "9:00",
+        "title": "Generale Repetitie Prinsjesdag",
+        "location": "Paleis Noordeinde, Den Haag",
+        "band": "SDF",
+        "description": "Laatste voorbereidingen voor Prinsjesdag."
+    },
+
+    {
+        "date": "13-09-2026",
+        "time": "9:00",
+        "title": "Concert Paleis Noordeinde",
+        "location": "Paleis Noordeinde, Den Haag",
+        "band": "MCB",
+        "description": ""
+    },
+
+    {
+        "date": "13-09-2026",
+        "time": "15:00",
+        "title": "Streetparade Loenhout",
+        "location": "Loenhout, Belgie",
+        "band": "SDF",
+        "description": ""
+    },
+
+    {
+        "date": "21-09-2026",
+        "time": "15:00",
+        "title": "Streetparade Loenhout",
+        "location": "Loenhout, Belgie",
+        "band": "SDF",
+        "description": ""
+    },
+
+        {
+        "date": "27-04-2028",
+        "time": "19:30",
+        "title": "Taptoe Hendrik Ido Ambacht",
+        "location": "Hendrik Ido Ambacht",
+        "band": "SDF"
+    },
+
+        {
+        "date": "2-07-2027",
+        "time": "20:00",
+        "title": "Taptoe Lier",
+        "location": "Lier, Belgie",
+        "band": "SDF"
+    },
+
+            {
+        "date": "3-07-2027",
+        "time": "20:00",
+        "title": "Taptoe Brugge",
+        "location": "Brugge, Belgie",
+        "band": "SDF"
+    },
+
+    {
+        "date": "3-07-2027",
+        "time": "20:00",
+        "title": "Taptoe Aalten",
+        "location": "Aalten",
+        "band": "SDF"
+    },
+
+
+    {
+        "date": "3-07-2027",
+        "time": "20:00",
+        "title": "Taptoe Aalten",
+        "location": "Aalten",
+        "band": "SDF"
+    }
+
+
+]
