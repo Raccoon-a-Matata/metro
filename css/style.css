@@ -84,7 +84,7 @@ header {
 }
 
 .logo img {
-    height: 50px;
+    height: 70px;
     width: auto;
     display: block;
 }
@@ -898,7 +898,7 @@ footer {
     }
 
     .logo img {
-        height: 65px;
+        height: 75px;
     }
 
     nav {
@@ -1267,4 +1267,215 @@ footer {
 
 .past-year-divider span {
     font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+footer {
+    background-color: #0E123D;
+    color: #ffffff;
+    margin-top: 5px;
+    padding: 50px 0;
+    border-top: none;
+}
+
+.footer-container {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.9rem;
+}
+
+/* Brand */
+.footer-brand {
+    max-width: 200px;
+}
+
+.footer-brand img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 18px;
+}
+
+.footer-brand p {
+    color: #b9c1c8;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.85);
+
+    text-decoration: none;
+
+    margin-left: 24px;
+
+    font-size: 0.9rem;
+
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: var(--orange);
+}
+
+
+/* Footer headings */
+
+.footer-container h3 {
+    color: #f28c28;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Links */
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #cbd1d6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #f28c28;
+}
+
+/* Bottom bar */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 5px 0;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #929da6;
+    font-size: 9px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+}
+
+
+/* Footer: make the two existing footer definitions work as one system */
+footer {
+    margin-top: 0;
+    padding: 38px 0 14px;
+    background: #0c1038;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.footer-container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+    gap: 42px;
+}
+
+.footer-brand {
+    max-width: 240px;
+}
+
+.footer-brand img {
+    max-width: 180px;
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.footer-brand p {
+    color: rgba(255, 255, 255, 0.62);
+    line-height: 1.75;
+}
+
+.footer-container h3 {
+    margin-bottom: 8px;
+    color: #ff765f;
+    font-size: 0.9rem;
+    letter-spacing: 0.035em;
+}
+
+.footer-links,
+.footer-contact {
+    gap: 8px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.86rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    margin-top: 28px;
+    padding: 14px 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.footer-bottom-content {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 0.75rem;
 }
