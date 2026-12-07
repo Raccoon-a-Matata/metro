@@ -24,34 +24,41 @@
 <!-- ================= NAVIGATION ================= -->
 
 <header>
-
     <div class="container nav">
 
-        <div class="logo">
-            <a href="index.html">
-                <img src="afbeeldingen/MetroLogoWitKort.png" alt="M.E.T.R.O. Scheveningen">
-            </a>
-        </div>
+        <a href="index.html" class="logo">
+            <img src="afbeeldingen/MetroLogoWitKort.png" alt="M.E.T.R.O. Scheveningen">
+        </a>
 
-        <nav>
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="primary-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
+        <div class="nav-menu" id="primary-menu">
+            <nav>
             <a href="agenda.html">Agenda</a>
             <a href="nieuws.html">Nieuws</a>
             <a href="fotos.html">Foto's</a>
+            <a href="over.html">Orkesten</a>
             <a href="partners.html">Partners</a>
+            </nav>
 
-        </nav>
-
-        <div class="buttons">
-
-            <a class="btn btn-orange" href="#">Boek nu</a>
-            <a class="btn btn-outline" href="#">Word lid</a>
-
+            <div class="buttons">
+                <a href="#" class="btn btn-orange">Boek nu</a>
+                <a href="#" class="btn btn-outline">Word lid</a>
+            </div>
         </div>
 
     </div>
-
 </header>
+
+<button class="menu-backdrop" aria-label="Sluit menu"></button>
 
 
 <!-- ================= BANNER ================= -->
@@ -130,6 +137,7 @@
 
 
 <script src="js/partners.js"></script>
+<script src="js/nav.js"></script>
 
 </body>
 
