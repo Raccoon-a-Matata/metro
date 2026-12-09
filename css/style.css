@@ -242,10 +242,15 @@ nav a:hover::after {
 .hero-agenda{
      background-image:
         linear-gradient(
-            90deg,
+            111deg,
             rgba(17, 22, 74, 0.40) 0%,
             rgba(17, 22, 74, 0.25) 45%,
             rgba(17, 22, 74, 0.05) 100%
+        ),
+        linear-gradient(
+        to top,
+        rgba(10, 12, 24, 0.72) 0%,
+        transparent 13%
         ),
         url("../afbeeldingen/09-2026-ConcertBand.jpeg");
 
@@ -254,10 +259,15 @@ nav a:hover::after {
 .hero-ons{
      background-image:
         linear-gradient(
-            90deg,
+            111deg,
             rgba(17, 22, 74, 0.40) 0%,
             rgba(17, 22, 74, 0.25) 45%,
             rgba(17, 22, 74, 0.05) 100%
+        ),
+        linear-gradient(
+        to top,
+        rgba(10, 12, 24, 0.72) 0%,
+        transparent 13%
         ),
         url("../afbeeldingen/gallerij/DSC04983.JPG");
         background-position: center 100%;
@@ -267,10 +277,15 @@ nav a:hover::after {
 .hero-nieuws {
          background-image:
         linear-gradient(
-            90deg,
+            111deg,
             rgba(17, 22, 74, 0.40) 0%,
             rgba(17, 22, 74, 0.25) 45%,
             rgba(17, 22, 74, 0.05) 100%
+        ),
+        linear-gradient(
+        to top,
+        rgba(10, 12, 24, 0.72) 0%,
+        transparent 13%
         ),
         url("../afbeeldingen/Noordeinde.jpeg");
         background-position: center 92%;
@@ -280,10 +295,15 @@ nav a:hover::after {
 .hero-fotos {
          background-image:
         linear-gradient(
-            90deg,
+            111deg,
             rgba(17, 22, 74, 0.40) 0%,
             rgba(17, 22, 74, 0.25) 45%,
             rgba(17, 22, 74, 0.05) 100%
+        ),
+        linear-gradient(
+        to top,
+        rgba(10, 12, 24, 0.72) 0%,
+        transparent 13%
         ),
         url("../afbeeldingen/DSC_4526.jpg");
         background-position: center 52%;
