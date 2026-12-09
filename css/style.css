@@ -259,10 +259,10 @@ nav a:hover::after {
             rgba(17, 22, 74, 0.25) 45%,
             rgba(17, 22, 74, 0.05) 100%
         ),
-        url("../afbeeldingen/gallerij/08-2026-MetroBelgie.jpeg");
+        url("../afbeeldingen/gallerij/DSC04983.JPG");
         background-position: center 100%;
-
 }
+
 
 .hero-nieuws {
          background-image:
@@ -274,6 +274,19 @@ nav a:hover::after {
         ),
         url("../afbeeldingen/Noordeinde.jpeg");
         background-position: center 92%;
+}
+
+
+.hero-fotos {
+         background-image:
+        linear-gradient(
+            90deg,
+            rgba(17, 22, 74, 0.40) 0%,
+            rgba(17, 22, 74, 0.25) 45%,
+            rgba(17, 22, 74, 0.05) 100%
+        ),
+        url("../afbeeldingen/DSC_4526.jpg");
+        background-position: center 52%;
 }
 
 .hero::after {
@@ -348,7 +361,7 @@ nav a:hover::after {
 ========================================================= */
 
 .section {
-    padding: 100px 0;
+    padding: 90px 0;
 }
 
 .section h2 {
@@ -605,43 +618,6 @@ a,
     border-radius: 0 4px 4px 0;
 }
 
-
-#all-events{
-    width: 87%;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    margin: 0 auto;
-    margin-bottom: 40px;
-}
-
-#all-events .event-item {
-    min-height: 0;
-    display: flex;
-    gap: 12px;
-    padding: 10px;
-    margin-bottom: 10px;
-}
-
-#all-events .event-item img {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-}
-
-#all-events .event-item h2 {
-    font-size: 16px;
-    margin: 0;
-}
-
-#all-events .event-item small {
-    font-size: 11px;
-}
-
-#all-events .event-item .news-text {
-    font-size: 12px;
-    margin: 5px 0;
-}
 
 
 
@@ -1382,7 +1358,7 @@ footer {
     /* Sections */
 
     .section {
-        padding: 70px 0;
+        padding: 20px 0;
     }
 
     .section h2 {
