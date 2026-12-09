@@ -201,7 +201,7 @@ nav a:hover::after {
     border-color: var(--white);
 }
 
-.section .btn{
+.section .btn-orange{
     margin-left: 75px;
 }
 
@@ -556,7 +556,7 @@ nav a:hover::after {
 }
 
 /* =========================================================
-   EVENTS
+   Agenda
 ========================================================= */
 
 .agenda-grid {
@@ -605,57 +605,6 @@ a,
     border-radius: 0 4px 4px 0;
 }
 
-.partner {
-    position: relative;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 20px;
-
-    padding: 25px;
-
-    background: var(--white);
-    color: var(--text);
-
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-
-    box-shadow: var(--shadow-sm);
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-.partner::before {
-    content: "";
-
-    position: absolute;
-    left: 0;
-    top: 20px;
-    bottom: 20px;
-
-    width: 3px;
-
-    background: var(--orange);
-    border-radius: 0 4px 4px 0;
-}
-
-.partner-logo {
-    max-width: 100px;
-    max-height: 75px;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-}
-
-/*
-
-.event:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-md);
-}
-    */
 
 #all-events{
     width: 87%;
@@ -694,30 +643,10 @@ a,
     margin: 5px 0;
 }
 
-/* WMC achievement section */
-.sdf-content {
-    display: flex;
-    align-items: center;
-    gap: 35px;
-    max-width: 90%;
-    margin: 0 auto;
-}
 
-.sdf {
-    flex: 0 0 40%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
 
-.sdf img {
-    max-width: 100%;
-    max-height: 400px;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    border: solid 2px var(--white);
-}
+
+
 
 /* =========================================================
    REVIEWS
@@ -773,331 +702,18 @@ blockquote::before {
     gap: 30px;
 }
 
-/* =========================================================
-   TABLET
-========================================================= */
 
-@media (max-width: 1000px) {
 
-    .nav {
-        gap: 25px;
-    }
 
-    nav {
-        gap: 20px;
-    }
 
-    .sponsors {
-        grid-template-columns: repeat(2, 1fr);
-    }
 
-    .agenda-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 
-    .reviews {
-        grid-template-columns: 1fr;
-    }
 
-    #recent-gallery {
-        grid-template-rows: repeat(3, 230px);
-    }
-}
 
-/* =========================================================
-   MOBILE
-========================================================= */
 
-@media (max-width: 700px) {
 
-    .container {
-        width: min(92%, var(--container));
-    }
 
-    .nav {
-        flex-direction: column;
-        gap: 18px;
 
-        padding: 18px 0;
-    }
-
-    .logo img {
-        height: 75px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px 20px;
-    }
-
-    nav a {
-        font-size: 0.85rem;
-    }
-
-    .buttons {
-        width: 100%;
-        justify-content: center;
-    }
-
-    .btn {
-        min-height: 44px;
-        padding: 0 18px;
-    }
-
-    /* Hero */
-
-    .hero {
-        min-height: 650px;
-
-        background-position: center;
-    }
-
-    .overlay {
-        min-height: 650px;
-        padding: 180px 20px 100px;
-    }
-
-    .hero h1 {
-        font-size: clamp(2.7rem, 12vw, 4rem);
-        letter-spacing: -1.5px;
-    }
-
-    .hero p {
-        font-size: 1rem;
-    }
-
-    /* Sections */
-
-    .section {
-        padding: 70px 0;
-    }
-
-    .section h2 {
-        margin-bottom: 35px;
-    }
-
-    /* Sponsors */
-
-    .sponsors {
-        width: 85%;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-        margin: 0 auto;
-    }
-
-    .sponsor {
-        height: 75px;
-    }
-
-    /* Agenda */
-
-    .agenda-filters {
-        gap: 25px;
-        margin-bottom: 35px;
-    }
-
-    .filter-button {
-        font-size: 0.85rem;
-    }
-
-    .agenda-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .event {
-        padding: 25px;
-    }
-
-    /* Gallery */
-
-    #recent-gallery {
-        display: grid;
-
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: repeat(3, 190px);
-
-        gap: 10px;
-    }
-
-    #recent-gallery .photo:nth-child(1),
-    #recent-gallery .photo:nth-child(2),
-    #recent-gallery .photo:nth-child(3),
-    #recent-gallery .photo:nth-child(4),
-    #recent-gallery .photo:nth-child(5),
-    #recent-gallery .photo:nth-child(6) {
-        grid-column: auto;
-        grid-row: auto;
-    }
-
-    /* Footer */
-
-    .footer {
-        flex-direction: column;
-
-        text-align: center;
-
-        gap: 20px;
-    }
-
-    .footer a {
-        display: inline-block;
-        margin: 5px 10px;
-    }
-}
-
-/* =========================================================
-   Nieuws
-========================================================= */
-
-.news-item {
-    display: flex;
-    min-height: 250px;
-    margin-bottom: 15px;
-    background: var(--white);
-    text-decoration: none;
-    color: inherit;
-    gap: 10px;
-    padding: 3px;
-    border-radius: var(--radius-md);
-}
-
-.news-item img {
-    width: 325px;
-    height: 244px;
-    object-fit: cover;
-    border-radius: var(--radius-md);
-}
-
-.news-item h2 {
-    margin-top: 15px;
-    color: var(--primary);
-    margin-bottom: 10px;
-    text-align: left;
-}
-
-.news-item p {
-    margin-right: 20px;
-    text-align: left;
-}
-
-#gallery {
-    width: 85%;
-    max-width: 1200px;
-    margin: 0 auto 60px;
-}
-
-#gallery .photo-grid {
-    columns: 3;
-    column-gap: 10px;
-    margin-top: 30px;
-}
-
-#gallery .photo-grid img {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin-bottom: 10px;
-    border-radius: var(--radius-md);
-
-    cursor: pointer;
-    transition: transform 0.3s ease;
-    break-inside: avoid;
-}
-
-#gallery .photo-grid img:hover {
-    transform: scale(1.01);
-}
-
-@media (max-width: 900px) {
-    #gallery {
-        width: 90%;
-    }
-
-    #gallery .photo-grid {
-        columns: 2;
-    }
-}
-
-@media (max-width: 550px) {
-    #gallery {
-        width: 92%;
-    }
-
-    #gallery .photo-grid {
-        columns: 1;
-    }
-}
-
-/* ========================================
-   LIGHTBOX
-======================================== */
-
-#lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-
-    width: 100%;
-    height: 100%;
-    padding: 50px 70px;
-
-    background: rgba(10, 12, 25, 0.96);
-
-    align-items: center;
-    justify-content: center;
-
-    z-index: 1000;
-}
-
-#lightbox img {
-    max-width: 90%;
-    max-height: 85vh;
-    object-fit: contain;
-
-    border-radius: 5px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-}
-
-#lightbox button {
-    background: rgba(255, 255, 255, 0.08);
-    border: none;
-    border-radius: 50%;
-
-    width: 48px;
-    height: 48px;
-
-    color: white;
-    font-size: 30px;
-    line-height: 1;
-
-    cursor: pointer;
-    transition: background 0.2s ease, opacity 0.2s ease;
-}
-
-#lightbox button:hover {
-    background: rgba(255, 255, 255, 0.2);
-}
-
-#previous {
-    position: absolute;
-    left: 25px;
-}
-
-#next {
-    position: absolute;
-    right: 25px;
-}
-
-#close {
-    position: absolute;
-    top: 20px;
-    right: 25px;
-}
-
-.read-more { background: none; color: var(--orange); border: none; padding: 0; margin-left: 5px; font: inherit; text-decoration: underline; cursor: pointer; } 
-.read-more:hover { text-decoration: none; }
 
 /* =========================================================
    SMALL MOBILE
@@ -1132,6 +748,8 @@ blockquote::before {
 
     margin: 20px 0 0;
 }
+
+.past-year-divider span{color:white;}
 
 .past-year-divider::before,
 .past-year-divider::after {
@@ -1690,5 +1308,153 @@ footer {
         flex-direction: column;
         text-align: center;
         gap: 10px;
+    }
+}
+
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .nav {
+        gap: 25px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .sponsors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .agenda-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews {
+        grid-template-columns: 1fr;
+    }
+
+    #recent-gallery {
+        grid-template-rows: repeat(3, 230px);
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: min(92%, var(--container));
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: 650px;
+
+        background-position: center;
+    }
+
+    .overlay {
+        min-height: 650px;
+        padding: 180px 20px 100px;
+    }
+
+    .buttons{flex-direction: row;}
+
+    .hero h1 {
+        font-size: clamp(2.7rem, 12vw, 4rem);
+        letter-spacing: -1.5px;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* Sections */
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .section h2 {
+        margin-bottom: 35px;
+    }
+
+    /* Sponsors */
+
+    .sponsors {
+        width: 85%;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin: 0 auto;
+    }
+
+    .sponsor {
+        height: 75px;
+    }
+
+    /* Agenda */
+
+    .agenda-filters {
+        gap: 25px;
+        margin-bottom: 35px;
+    }
+
+    .filter-button {
+        font-size: 0.85rem;
+    }
+
+    .agenda-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .event {
+        padding: 25px;
+    }
+
+    /* Gallery */
+
+    #recent-gallery {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(3, 190px);
+
+        gap: 10px;
+    }
+
+    #recent-gallery .photo:nth-child(1),
+    #recent-gallery .photo:nth-child(2),
+    #recent-gallery .photo:nth-child(3),
+    #recent-gallery .photo:nth-child(4),
+    #recent-gallery .photo:nth-child(5),
+    #recent-gallery .photo:nth-child(6) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    /* Footer */
+
+    .footer {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 20px;
+    }
+
+    .footer a {
+        display: inline-block;
+        margin: 5px 10px;
     }
 }

@@ -385,9 +385,9 @@ currentPhotos = getPhotos(event);
 
 gallery.innerHTML = `
 
-    <h1>${event.title}</h1>
+    <h2>${event.title}</h2>
 
-    <p>${event.location}</p>
+    <p>${formatDate(event.date)}, ${event.location}</p>
 
     <div class="photo-grid">
 

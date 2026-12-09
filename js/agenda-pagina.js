@@ -244,7 +244,9 @@ function displayEvents(band) {
     // =====================================================
 
     const loadMoreButton =
-        document.createElement("button");
+    document.createElement("button");
+
+    loadMoreButton.classList.add("btn", "btn-orange");
 
     loadMoreButton.id =
         "load-more-events";
